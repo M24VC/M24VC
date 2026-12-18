@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-light.svg" alt="M24VC — Independent developer building AI evaluation tools, Go desktop apps, and Cloudflare-powered web experiences" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-signature.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-signature.svg">
+    <img src="./assets/hero-light-signature.svg" alt="M24VC — Independent developer building AI evaluation tools, Go desktop apps, and Cloudflare-powered web experiences" width="100%">
   </picture>
 </p>
 
