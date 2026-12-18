@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-signature.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-signature.svg">
-    <img src="./assets/hero-light-signature.svg" alt="M24VC — Independent developer building AI evaluation tools, Go desktop apps, and Cloudflare-powered web experiences" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-bilingual.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-bilingual.svg">
+    <img src="./assets/hero-light-bilingual.svg" alt="M24VC — 獨立開發者 / Independent Developer。AI 評測工具、Go 桌面應用與 Cloudflare 網站系統。" width="100%">
   </picture>
 </p>
 
@@ -10,42 +10,101 @@
   <a href="https://myblog.m24vc.com/"><b>Blog</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.youtube.com/@M24VC"><b>YouTube</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/M24VC?tab=repositories"><b>Repositories</b></a>
 </p>
 
-## Hi, I'm VC 👋
+## 嗨，我是 VC 👋 · Hi, I'm VC
+
+我是台灣的獨立開發者，專注打造 **AI 評測工具**、**Go 桌面應用** 與 **Cloudflare 網站系統**。我喜歡把複雜流程變成快速、直觀、可驗證的軟體。
 
 I'm an independent developer based in Taiwan, building **AI evaluation tools**, **Go desktop apps**, and **Cloudflare-powered web systems**. I like turning messy workflows into software that is fast, visual, and easy to verify.
 
-> 專注於 AI 評測工具、Go 桌面應用與 Cloudflare／Web 系統，把複雜流程做成可視化、可操作、可驗證的工具。
-
-- **Building** — [Codex Candy Eval Desktop](https://github.com/M24VC/codex-candy-eval-desktop) and [Magpie Codex Eval](https://github.com/M24VC/magpie-codex-eval)
-- **Exploring** — local-first desktop UX, model behavior, SSR/AEO, and Cloudflare Workers
-- **Writing** — build logs and technical notes at [myblog.m24vc.com](https://myblog.m24vc.com/)
+- **正在開發 · Building** — [Codex Candy Eval Desktop](https://github.com/M24VC/codex-candy-eval-desktop) 與 [Magpie Codex Eval](https://github.com/M24VC/magpie-codex-eval)
+- **持續探索 · Exploring** — 本機優先桌面體驗、模型行為分析、SSR/AEO 與 Cloudflare Workers / local-first desktop UX, model behavior, SSR/AEO, and Cloudflare Workers
+- **技術寫作 · Writing** — 建站紀錄與實作筆記：[M24VC Blog](https://myblog.m24vc.com/)
 
 ---
 
-## Featured work
+## GitHub 數據 · GitHub Stats
+
+即時同步公開統計、常用語言、連續貢獻與年度活動。<br>
+Live snapshot of public stats, top languages, contribution streaks, and yearly activity.
+
+### 繁體中文圖表 · Traditional Chinese
+
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;icon_color=2DD4BF&amp;amp;ring_color=2DD4BF&amp;amp;border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;ring_color=0D9488&amp;amp;border_color=DEDCD4">
+  <img src="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;ring_color=0D9488&amp;amp;border_color=DEDCD4" alt="M24VC 的 GitHub 統計資料" height="168">
+</picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;border_color=DEDCD4">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;border_color=DEDCD4" alt="最常使用的程式語言" height="168">
+</picture>
+</p>
+
+### English charts
+
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;icon_color=2DD4BF&amp;amp;ring_color=2DD4BF&amp;amp;border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;ring_color=0D9488&amp;amp;border_color=DEDCD4">
+  <img src="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;ring_color=0D9488&amp;amp;border_color=DEDCD4" alt="M24VC&#x27;s GitHub stats" height="168">
+</picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;border_color=DEDCD4">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;border_color=DEDCD4" alt="Most used languages" height="168">
+</picture>
+</p>
+
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=M24VC&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;background=0D1826&amp;amp;border=294056&amp;amp;stroke=294056&amp;amp;ring=2DD4BF&amp;amp;fire=F59E0B&amp;amp;currStreakNum=F8FAFC&amp;amp;sideNums=F8FAFC&amp;amp;currStreakLabel=5EEAD4&amp;amp;sideLabels=B7C3D2&amp;amp;dates=7B8CA2">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=M24VC&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;background=F7F5EF&amp;amp;border=DEDCD4&amp;amp;stroke=DEDCD4&amp;amp;ring=0D9488&amp;amp;fire=D97706&amp;amp;currStreakNum=0F172A&amp;amp;sideNums=0F172A&amp;amp;currStreakLabel=0F766E&amp;amp;sideLabels=475569&amp;amp;dates=64748B">
+  <img src="https://streak-stats.demolab.com?user=M24VC&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;background=F7F5EF&amp;amp;border=DEDCD4&amp;amp;stroke=DEDCD4&amp;amp;ring=0D9488&amp;amp;fire=D97706&amp;amp;currStreakNum=0F172A&amp;amp;sideNums=0F172A&amp;amp;currStreakLabel=0F766E&amp;amp;sideLabels=475569&amp;amp;dates=64748B" alt="M24VC&#x27;s GitHub contribution streak" height="168">
+</picture>
+</p>
+
+### 年度活動 · Yearly Activity
+
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&amp;amp;theme=github_dark&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;icon_color=2DD4BF&amp;amp;border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&amp;amp;theme=github&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;border_color=DEDCD4">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&amp;amp;theme=github&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;border_color=DEDCD4" alt="M24VC&#x27;s contribution activity over the last year" width="100%">
+</picture>
+</p>
+
+---
+
+## 精選作品 · Featured work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/M24VC/codex-candy-eval-desktop">Codex Candy Eval Desktop</a></h3>
-      <p>Windows desktop dashboard for OpenAI Responses API evaluation — candy benchmarks, model fingerprinting, and inline HTML/SVG previews.</p>
+      <p>Windows 桌面儀表板，透過 OpenAI Responses API 執行糖果題基準、模型指紋檢測，並即時預覽 HTML/SVG 輸出。</p>
+      <p><sub>Windows desktop dashboard for OpenAI Responses API evaluation — candy benchmarks, model fingerprinting, and inline HTML/SVG previews.</sub></p>
       <p><code>Go</code> · <code>WebView2</code> · <code>OpenAI Responses API</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/M24VC/magpie-codex-eval">Magpie Codex Eval</a></h3>
-      <p>Magpie page plugin for per-account Codex evaluations — candy benchmark, fingerprint detection, and sandboxed pelican previews.</p>
+      <p>Magpie 頁面外掛，逐一帳號執行糖果題、指紋檢測與畫鵜鶘測試，不需要手動切換帳號。</p>
+      <p><sub>Magpie page plugin for per-account Codex evaluations — candy benchmark, fingerprint detection, and sandboxed pelican previews.</sub></p>
       <p><code>JavaScript</code> · <code>Bun</code> · <code>Magpie</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/M24VC/lolinet">LoliNet</a></h3>
-      <p>Cyberpunk-inspired navigation portal with SSR, SEO/AEO, TOTP 2FA, local image uploads, and a plugin-ready admin console.</p>
+      <p>賽博龐克風格的個人導覽站系統，支援 SSR、SEO/AEO、TOTP 2FA、本機圖片上傳與外掛式管理後台。</p>
+      <p><sub>Cyberpunk-inspired navigation portal with SSR, SEO/AEO, TOTP 2FA, local image uploads, and a plugin-ready admin console.</sub></p>
       <p><code>Node.js</code> · <code>SQLite</code> · <code>Cloudflare</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/M24VC/Hacker-style-Terminal---Website-Toolbox">Hacker-Style Terminal</a></h3>
-      <p>Lightweight browser reconnaissance terminal for DNS, WHOIS, MX/NS lookups, and WebRTC leak checks through DoH.</p>
+      <p>輕量瀏覽器網路偵察工具，透過 DoH 查詢 DNS、WHOIS、MX/NS，並檢測 WebRTC 內網 IP 洩漏。</p>
+      <p><sub>Lightweight browser reconnaissance terminal for DNS, WHOIS, MX/NS lookups, and WebRTC leak checks through DoH.</sub></p>
       <p><code>JavaScript</code> · <code>DoH</code> · <code>WebRTC</code></p>
     </td>
   </tr>
@@ -53,7 +112,7 @@ I'm an independent developer based in Taiwan, building **AI evaluation tools**, 
 
 ---
 
-## Toolbox
+## 技術棧 · Toolbox
 
 <p>
   <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
@@ -69,9 +128,9 @@ I'm an independent developer based in Taiwan, building **AI evaluation tools**, 
 
 ---
 
-## Writing & updates
+## 寫作與更新 · Writing & updates
 
-- **[M24VC Blog](https://myblog.m24vc.com/)** — tutorials, build logs, and notes on AI tooling and the open web.
-- **[YouTube @M24VC](https://www.youtube.com/@M24VC)** — videos and walkthroughs.
+- **[M24VC Blog](https://myblog.m24vc.com/)** — AI 工具、網站系統與實作筆記 / tutorials, build logs, and notes on AI tooling and the open web.
+- **[YouTube @M24VC](https://www.youtube.com/@M24VC)** — 影片與實作分享 / videos and walkthroughs.
 
-<p align="center"><sub>Build useful things. Measure them. Ship them.</sub></p>
+<p align="center"><sub>打造有用的東西，衡量它，然後交付。 · Build useful things. Measure them. Ship them.</sub></p>
