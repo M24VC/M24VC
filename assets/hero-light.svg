@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 440" width="1600" height="440" role="img" aria-labelledby="title desc">
+  <title id="title">M24VC — Independent Developer</title>
+  <desc id="desc">M24VC builds AI evaluation tools, Go desktop apps, and Cloudflare-powered web systems. A dashboard preview shows candy benchmark, model fingerprint, and pelican preview metrics.</desc>
+  <defs>
+    <clipPath id="hero-light-clip">
+      <rect width="1600" height="440" rx="28"/>
+    </clipPath>
+    <pattern id="hero-light-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#0F172A" opacity="0.075"/>
+    </pattern>
+    <radialGradient id="hero-light-glow-teal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1260 40) rotate(125) scale(580 420)">
+      <stop offset="0" stop-color="#0D9488" stop-opacity="0.13"/>
+      <stop offset="0.58" stop-color="#0D9488" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-light-glow-amber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1520 440) rotate(-130) scale(420 300)">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.11"/>
+      <stop offset="0.68" stop-color="#F59E0B" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hero-light-accent" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="0.42" stop-color="#0D9488"/>
+      <stop offset="0.72" stop-color="#D97706"/>
+      <stop offset="1" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="hero-light-bar-teal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="hero-light-bar-amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D97706"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="hero-light-bar-coral" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E11D48"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+    <filter id="hero-light-shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dx="0" dy="18" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.18"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#hero-light-clip)">
+    <rect width="1600" height="440" fill="#F7F5EF"/>
+    <rect width="1600" height="440" fill="url(#hero-light-grid)"/>
+    <rect width="1600" height="440" fill="url(#hero-light-glow-teal)"/>
+    <rect width="1600" height="440" fill="url(#hero-light-glow-amber)"/>
+
+    <!-- quiet technical contour lines -->
+    <g fill="none" stroke="#0F766E" stroke-width="1.5" opacity="0.13">
+      <path d="M 845 -20 C 1030 92, 942 266, 1115 462"/>
+      <path d="M 888 -20 C 1070 96, 986 272, 1162 462"/>
+      <path d="M 932 -20 C 1112 102, 1030 278, 1210 462"/>
+    </g>
+    <g fill="none" stroke="#D97706" stroke-width="1.25" opacity="0.11">
+      <path d="M 0 386 C 260 334, 510 432, 822 374"/>
+      <path d="M 0 408 C 280 354, 540 452, 862 394"/>
+    </g>
+
+    <!-- top edge accent -->
+    <rect x="0" y="0" width="1600" height="4" fill="url(#hero-light-accent)" opacity="0.90"/>
+
+    <!-- left: identity -->
+    <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <rect x="84" y="62" width="40" height="4" rx="2" fill="#0F766E"/>
+      <text x="140" y="71" fill="#0D9488" font-size="18" font-weight="700" letter-spacing="3.2" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace">INDEPENDENT DEVELOPER</text>
+
+      <text x="80" y="206" fill="#0F172A" font-size="104" font-weight="800" letter-spacing="-5">M24<tspan fill="#0F766E">VC</tspan></text>
+      <text x="84" y="264" fill="#475569" font-size="27" font-weight="500">AI evaluation tools  ·  Go desktop apps  ·  Cloudflare web</text>
+
+      <!-- focus chips -->
+      <g font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14.5" font-weight="600" letter-spacing="1.2">
+        <rect x="84" y="306" width="151" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25"/>
+        <text x="159.5" y="331" text-anchor="middle" fill="#475569">AI EVALUATION</text>
+
+        <rect x="247" y="306" width="151" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25"/>
+        <text x="322.5" y="331" text-anchor="middle" fill="#475569">GO + WEBVIEW2</text>
+
+        <rect x="410" y="306" width="133" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25"/>
+        <text x="476.5" y="331" text-anchor="middle" fill="#475569">CLOUDFLARE</text>
+      </g>
+
+      <g font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="15" font-weight="500" letter-spacing="1.6" fill="#64748B">
+        <circle cx="91" cy="382" r="4.5" fill="#0F766E"/>
+        <text x="106" y="387">BUILD  ·  MEASURE  ·  SHIP</text>
+      </g>
+    </g>
+
+    <!-- right: evaluation dashboard motif -->
+    <g filter="url(#hero-light-shadow)">
+      <rect x="1050" y="72" width="468" height="296" rx="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    </g>
+    <path d="M 1072 72 H 1496 Q 1518 72 1518 94 V 120 H 1050 V 94 Q 1050 72 1072 72 Z" fill="#F1F5F9"/>
+    <line x1="1050" y1="120" x2="1518" y2="120" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- window chrome -->
+    <circle cx="1076" cy="96" r="5.5" fill="#E11D48"/>
+    <circle cx="1097" cy="96" r="5.5" fill="#D97706"/>
+    <circle cx="1118" cy="96" r="5.5" fill="#0F766E"/>
+    <text x="1144" y="101" fill="#64748B" font-size="14.5" font-weight="600" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace">codex-eval / local dashboard</text>
+
+    <!-- metric rows -->
+    <g font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace">
+      <text x="1076" y="157" fill="#475569" font-size="15" font-weight="600" letter-spacing="0.5">01  CANDY BENCHMARK</text>
+      <text x="1492" y="157" text-anchor="end" fill="#0F172A" font-size="16" font-weight="700">60%</text>
+      <rect x="1076" y="170" width="416" height="11" rx="5.5" fill="#E2E8F0"/>
+      <rect x="1076" y="170" width="249.6" height="11" rx="5.5" fill="url(#hero-light-bar-teal)"/>
+
+      <text x="1076" y="222" fill="#475569" font-size="15" font-weight="600" letter-spacing="0.5">02  MODEL FINGERPRINT</text>
+      <text x="1492" y="222" text-anchor="end" fill="#0F172A" font-size="16" font-weight="700">0.82</text>
+      <rect x="1076" y="235" width="416" height="11" rx="5.5" fill="#E2E8F0"/>
+      <rect x="1076" y="235" width="316.2" height="11" rx="5.5" fill="url(#hero-light-bar-amber)"/>
+
+      <text x="1076" y="287" fill="#475569" font-size="15" font-weight="600" letter-spacing="0.5">03  PELICAN PREVIEW</text>
+      <text x="1492" y="287" text-anchor="end" fill="#0F172A" font-size="16" font-weight="700">READY</text>
+      <rect x="1076" y="300" width="416" height="11" rx="5.5" fill="#E2E8F0"/>
+      <rect x="1076" y="300" width="362" height="11" rx="5.5" fill="url(#hero-light-bar-coral)"/>
+
+      <circle cx="1081" cy="341" r="4.5" fill="#0F766E"/>
+      <text x="1095" y="346" fill="#64748B" font-size="13.5" font-weight="500" letter-spacing="0.4">LOCAL-FIRST  ·  SANDBOXED PREVIEWS  ·  TRACEABLE</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1598.5" height="438.5" rx="27.25" fill="none" stroke="#DEDCD4" stroke-width="1.5"/>
+  </g>
+</svg>
