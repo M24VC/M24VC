@@ -75,6 +75,24 @@ Live snapshot of public stats, top languages, contribution streaks, and yearly a
 </picture>
 </p>
 
+### 開發時段與專案語言 · Productive Time & Languages by Repo
+
+依 UTC+8 統計每日提交時段，以及各專案主要語言分布。<br>
+Commit activity by hour (UTC+8) and primary language distribution by repository.
+
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M24VC&theme=github_dark&utcOffset=8&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M24VC&theme=github&utcOffset=8&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M24VC&theme=github&utcOffset=8&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4" alt="Commit activity by hour (UTC+8)" height="200">
+</picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M24VC&theme=github_dark&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M24VC&theme=github&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M24VC&theme=github&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4" alt="Top languages by repository" height="200">
+</picture>
+</p>
+
 ---
 
 ## 精選作品 · Featured work
