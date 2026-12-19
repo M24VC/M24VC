@@ -31,14 +31,14 @@ Live snapshot of public stats, top languages, contribution streaks, and yearly a
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;icon_color=2DD4BF&amp;amp;ring_color=2DD4BF&amp;amp;border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;ring_color=0D9488&amp;amp;border_color=DEDCD4">
-  <img src="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;ring_color=0D9488&amp;amp;border_color=DEDCD4" alt="M24VC 的 GitHub 統計資料" height="168">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=zh-tw&hide_border=true&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&ring_color=2DD4BF&border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=zh-tw&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&ring_color=0D9488&border_color=DEDCD4">
+  <img src="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=zh-tw&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&ring_color=0D9488&border_color=DEDCD4" alt="M24VC 的 GitHub 統計資料" height="168">
 </picture>
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;border_color=DEDCD4">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=zh-tw&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;border_color=DEDCD4" alt="最常使用的程式語言" height="168">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=zh-tw&hide_border=true&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=zh-tw&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&border_color=DEDCD4">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=zh-tw&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&border_color=DEDCD4" alt="最常使用的程式語言" height="168">
 </picture>
 </p>
 
@@ -46,22 +46,22 @@ Live snapshot of public stats, top languages, contribution streaks, and yearly a
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;icon_color=2DD4BF&amp;amp;ring_color=2DD4BF&amp;amp;border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;ring_color=0D9488&amp;amp;border_color=DEDCD4">
-  <img src="https://github-readme-stats.vercel.app/api?username=M24VC&amp;amp;show_icons=true&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;ring_color=0D9488&amp;amp;border_color=DEDCD4" alt="M24VC&#x27;s GitHub stats" height="168">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=en&hide_border=true&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&ring_color=2DD4BF&border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=en&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&ring_color=0D9488&border_color=DEDCD4">
+  <img src="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=en&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&ring_color=0D9488&border_color=DEDCD4" alt="M24VC&#x27;s GitHub stats" height="168">
 </picture>
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;border_color=DEDCD4">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&amp;amp;layout=compact&amp;amp;langs_count=8&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;border_color=DEDCD4" alt="Most used languages" height="168">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=en&hide_border=true&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=en&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&border_color=DEDCD4">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=en&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&border_color=DEDCD4" alt="Most used languages" height="168">
 </picture>
 </p>
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=M24VC&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;background=0D1826&amp;amp;border=294056&amp;amp;stroke=294056&amp;amp;ring=2DD4BF&amp;amp;fire=F59E0B&amp;amp;currStreakNum=F8FAFC&amp;amp;sideNums=F8FAFC&amp;amp;currStreakLabel=5EEAD4&amp;amp;sideLabels=B7C3D2&amp;amp;dates=7B8CA2">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=M24VC&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;background=F7F5EF&amp;amp;border=DEDCD4&amp;amp;stroke=DEDCD4&amp;amp;ring=0D9488&amp;amp;fire=D97706&amp;amp;currStreakNum=0F172A&amp;amp;sideNums=0F172A&amp;amp;currStreakLabel=0F766E&amp;amp;sideLabels=475569&amp;amp;dates=64748B">
-  <img src="https://streak-stats.demolab.com?user=M24VC&amp;amp;locale=en&amp;amp;hide_border=true&amp;amp;background=F7F5EF&amp;amp;border=DEDCD4&amp;amp;stroke=DEDCD4&amp;amp;ring=0D9488&amp;amp;fire=D97706&amp;amp;currStreakNum=0F172A&amp;amp;sideNums=0F172A&amp;amp;currStreakLabel=0F766E&amp;amp;sideLabels=475569&amp;amp;dates=64748B" alt="M24VC&#x27;s GitHub contribution streak" height="168">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=M24VC&locale=en&hide_border=true&background=0D1826&border=294056&stroke=294056&ring=2DD4BF&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=5EEAD4&sideLabels=B7C3D2&dates=7B8CA2">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=M24VC&locale=en&hide_border=true&background=F7F5EF&border=DEDCD4&stroke=DEDCD4&ring=0D9488&fire=D97706&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0F766E&sideLabels=475569&dates=64748B">
+  <img src="https://streak-stats.demolab.com?user=M24VC&locale=en&hide_border=true&background=F7F5EF&border=DEDCD4&stroke=DEDCD4&ring=0D9488&fire=D97706&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0F766E&sideLabels=475569&dates=64748B" alt="M24VC&#x27;s GitHub contribution streak" height="168">
 </picture>
 </p>
 
@@ -69,9 +69,9 @@ Live snapshot of public stats, top languages, contribution streaks, and yearly a
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&amp;amp;theme=github_dark&amp;amp;bg_color=0D1826&amp;amp;title_color=5EEAD4&amp;amp;text_color=B7C3D2&amp;amp;icon_color=2DD4BF&amp;amp;border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&amp;amp;theme=github&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;border_color=DEDCD4">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&amp;amp;theme=github&amp;amp;bg_color=F7F5EF&amp;amp;title_color=0F766E&amp;amp;text_color=475569&amp;amp;icon_color=0F766E&amp;amp;border_color=DEDCD4" alt="M24VC&#x27;s contribution activity over the last year" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&theme=github_dark&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&border_color=294056">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&theme=github&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&theme=github&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4" alt="M24VC&#x27;s contribution activity over the last year" width="100%">
 </picture>
 </p>
 
