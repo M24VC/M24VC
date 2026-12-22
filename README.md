@@ -24,74 +24,34 @@ I'm an independent developer based in Taiwan, building **AI evaluation tools**, 
 
 ## GitHub 數據 · GitHub Stats
 
-即時同步公開統計、常用語言、連續貢獻與年度活動。<br>
-Live snapshot of public stats, top languages, contribution streaks, and yearly activity.
-
-### 繁體中文圖表 · Traditional Chinese
+以下圖表由同一份 GitHub 快照產生，中文、英文與深淺主題始終同步。<br>
+These charts are generated from one GitHub snapshot, so Chinese, English, and both themes always stay in sync.
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=zh-tw&hide_border=true&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&ring_color=2DD4BF&border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=zh-tw&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&ring_color=0D9488&border_color=DEDCD4">
-  <img src="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=zh-tw&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&ring_color=0D9488&border_color=DEDCD4" alt="M24VC 的 GitHub 統計資料" height="168">
-</picture>
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=zh-tw&hide_border=true&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=zh-tw&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&border_color=DEDCD4">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=zh-tw&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&border_color=DEDCD4" alt="最常使用的程式語言" height="168">
-</picture>
-</p>
-
-### English charts
-
-<p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=en&hide_border=true&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&ring_color=2DD4BF&border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=en&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&ring_color=0D9488&border_color=DEDCD4">
-  <img src="https://github-readme-stats.vercel.app/api?username=M24VC&show_icons=true&locale=en&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&ring_color=0D9488&border_color=DEDCD4" alt="M24VC&#x27;s GitHub stats" height="168">
-</picture>
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=en&hide_border=true&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=en&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&border_color=DEDCD4">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M24VC&layout=compact&langs_count=8&locale=en&hide_border=true&bg_color=F7F5EF&title_color=0F766E&text_color=475569&border_color=DEDCD4" alt="Most used languages" height="168">
-</picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chart-stats-dark.svg?v=20261223">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/chart-stats-light.svg?v=20261223">
+    <img src="./assets/chart-stats-light.svg?v=20261223" alt="GitHub 統計資料 / GitHub Stats（中英雙語同步圖表）" width="100%">
+  </picture>
 </p>
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=M24VC&locale=en&hide_border=true&background=0D1826&border=294056&stroke=294056&ring=2DD4BF&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=5EEAD4&sideLabels=B7C3D2&dates=7B8CA2">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=M24VC&locale=en&hide_border=true&background=F7F5EF&border=DEDCD4&stroke=DEDCD4&ring=0D9488&fire=D97706&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0F766E&sideLabels=475569&dates=64748B">
-  <img src="https://streak-stats.demolab.com?user=M24VC&locale=en&hide_border=true&background=F7F5EF&border=DEDCD4&stroke=DEDCD4&ring=0D9488&fire=D97706&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0F766E&sideLabels=475569&dates=64748B" alt="M24VC&#x27;s GitHub contribution streak" height="168">
-</picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chart-languages-dark.svg?v=20261223">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/chart-languages-light.svg?v=20261223">
+    <img src="./assets/chart-languages-light.svg?v=20261223" alt="最常用的語言 / Top Languages（中英雙語同步圖表）" width="100%">
+  </picture>
 </p>
-
-### 年度活動 · Yearly Activity
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&theme=github_dark&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&theme=github&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M24VC&theme=github&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4" alt="M24VC&#x27;s contribution activity over the last year" width="100%">
-</picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chart-contributions-dark.svg?v=20261223">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/chart-contributions-light.svg?v=20261223">
+    <img src="./assets/chart-contributions-light.svg?v=20261223" alt="貢獻活動 / Contribution Activity（中英雙語同步圖表）" width="100%">
+  </picture>
 </p>
 
-### 開發時段與專案語言 · Productive Time & Languages by Repo
-
-依 UTC+8 統計每日提交時段，以及各專案主要語言分布。<br>
-Commit activity by hour (UTC+8) and primary language distribution by repository.
-
-<p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M24VC&theme=github_dark&utcOffset=8&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M24VC&theme=github&utcOffset=8&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M24VC&theme=github&utcOffset=8&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4" alt="Commit activity by hour (UTC+8)" height="200">
-</picture>
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M24VC&theme=github_dark&bg_color=0D1826&title_color=5EEAD4&text_color=B7C3D2&icon_color=2DD4BF&border_color=294056">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M24VC&theme=github&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M24VC&theme=github&bg_color=F7F5EF&title_color=0F766E&text_color=475569&icon_color=0F766E&border_color=DEDCD4" alt="Top languages by repository" height="200">
-</picture>
-</p>
+<p align="center"><sub>由同一份快照產生 · Generated from one synced snapshot · 更新方式：<code>python scripts/update_stats.py</code></sub></p>
 
 ---
 
