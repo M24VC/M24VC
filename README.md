@@ -1,19 +1,16 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-bilingual.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-bilingual.svg">
-    <img src="./assets/hero-light-bilingual.svg" alt="M24VC — 獨立開發者 / Independent Developer。AI 評測工具、Go 桌面應用與 Cloudflare 網站系統。" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-neutral.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-neutral.svg">
+    <img src="./assets/hero-light-neutral.svg" alt="M24VC — M24代言人VC" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://myblog.m24vc.com/"><b>Blog</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.youtube.com/@M24VC"><b>YouTube</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/M24VC?tab=repositories"><b>Repositories</b></a>
+  <a href="https://myblog.m24vc.com/"><b>Blog</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://m24vc.vercel.app/"><b>舊網站</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.youtube.com/@M24VC"><b>YouTube</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/M24VC?tab=repositories"><b>Repositories</b></a>
 </p>
 
-## 嗨，我是 VC 👋 · Hi, I'm VC
-
-台灣獨立開發者，專注打造 **AI 評測工具**、**Go 桌面應用** 與 **Cloudflare 網站系統**。<br>
-Independent developer in Taiwan, building **AI evaluation tools**, **Go desktop apps**, and **Cloudflare-powered web systems**.
+## Hi 我是 VC 👋
 
 ---
 
@@ -93,7 +90,3 @@ Independent developer in Taiwan, building **AI evaluation tools**, **Go desktop 
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111">
 </p>
-
----
-
-<p align="center"><sub>打造有用的東西，衡量它，然後交付。 · Build useful things. Measure them. Ship them.</sub></p>
