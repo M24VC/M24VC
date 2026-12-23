@@ -12,26 +12,18 @@
 
 ## 嗨，我是 VC 👋 · Hi, I'm VC
 
-我是台灣的獨立開發者，專注打造 **AI 評測工具**、**Go 桌面應用** 與 **Cloudflare 網站系統**。我喜歡把複雜流程變成快速、直觀、可驗證的軟體。
-
-I'm an independent developer based in Taiwan, building **AI evaluation tools**, **Go desktop apps**, and **Cloudflare-powered web systems**. I like turning messy workflows into software that is fast, visual, and easy to verify.
-
-- **正在開發 · Building** — [Codex Candy Eval Desktop](https://github.com/M24VC/codex-candy-eval-desktop) 與 [Magpie Codex Eval](https://github.com/M24VC/magpie-codex-eval)
-- **持續探索 · Exploring** — 本機優先桌面體驗、模型行為分析、SSR/AEO 與 Cloudflare Workers / local-first desktop UX, model behavior, SSR/AEO, and Cloudflare Workers
-- **技術寫作 · Writing** — 建站紀錄與實作筆記：[M24VC Blog](https://myblog.m24vc.com/)
+台灣獨立開發者，專注打造 **AI 評測工具**、**Go 桌面應用** 與 **Cloudflare 網站系統**。<br>
+Independent developer in Taiwan, building **AI evaluation tools**, **Go desktop apps**, and **Cloudflare-powered web systems**.
 
 ---
 
 ## GitHub 數據 · GitHub Stats
 
-以下圖表由同一份 GitHub 快照產生，中文、英文與深淺主題始終同步。<br>
-These charts are generated from one GitHub snapshot, so Chinese, English, and both themes always stay in sync.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/chart-stats-dark.svg?v=20261223">
     <source media="(prefers-color-scheme: light)" srcset="./assets/chart-stats-light.svg?v=20261223">
-    <img src="./assets/chart-stats-light.svg?v=20261223" alt="GitHub 統計資料 / GitHub Stats（中英雙語同步圖表）" width="100%">
+    <img src="./assets/chart-stats-light.svg?v=20261223" alt="GitHub 統計資料 / GitHub Stats" width="100%">
   </picture>
 </p>
 
@@ -39,7 +31,7 @@ These charts are generated from one GitHub snapshot, so Chinese, English, and bo
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/chart-languages-dark.svg?v=20261223">
     <source media="(prefers-color-scheme: light)" srcset="./assets/chart-languages-light.svg?v=20261223">
-    <img src="./assets/chart-languages-light.svg?v=20261223" alt="最常用的語言 / Top Languages（中英雙語同步圖表）" width="100%">
+    <img src="./assets/chart-languages-light.svg?v=20261223" alt="最常用的語言 / Top Languages" width="100%">
   </picture>
 </p>
 
@@ -47,11 +39,9 @@ These charts are generated from one GitHub snapshot, so Chinese, English, and bo
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/chart-contributions-dark.svg?v=20261223">
     <source media="(prefers-color-scheme: light)" srcset="./assets/chart-contributions-light.svg?v=20261223">
-    <img src="./assets/chart-contributions-light.svg?v=20261223" alt="貢獻活動 / Contribution Activity（中英雙語同步圖表）" width="100%">
+    <img src="./assets/chart-contributions-light.svg?v=20261223" alt="貢獻活動 / Contribution Activity" width="100%">
   </picture>
 </p>
-
-<p align="center"><sub>由同一份快照產生 · Generated from one synced snapshot · 更新方式：<code>python scripts/update_stats.py</code></sub></p>
 
 ---
 
@@ -105,10 +95,5 @@ These charts are generated from one GitHub snapshot, so Chinese, English, and bo
 </p>
 
 ---
-
-## 寫作與更新 · Writing & updates
-
-- **[M24VC Blog](https://myblog.m24vc.com/)** — AI 工具、網站系統與實作筆記 / tutorials, build logs, and notes on AI tooling and the open web.
-- **[YouTube @M24VC](https://www.youtube.com/@M24VC)** — 影片與實作分享 / videos and walkthroughs.
 
 <p align="center"><sub>打造有用的東西，衡量它，然後交付。 · Build useful things. Measure them. Ship them.</sub></p>
