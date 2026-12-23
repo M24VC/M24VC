@@ -8,42 +8,42 @@
   },
   "stats": {
     "public_repos": 23,
-    "original_repos": 13,
+    "non_fork_repos": 13,
     "stars": 2,
-    "commits_1y": 88,
-    "contributions_1y": 107,
-    "contributed_repos_1y": 12
+    "commits_1y": 91,
+    "contributions_1y": 110,
+    "repos_with_commits_1y": 12
   },
   "languages": [
     {
       "name": "HTML",
       "bytes": 1638346,
-      "percent": 49.72
+      "percent": 49.37
     },
     {
       "name": "TeX",
       "bytes": 831794,
-      "percent": 25.24
+      "percent": 25.07
     },
     {
       "name": "JavaScript",
       "bytes": 528314,
-      "percent": 16.03
+      "percent": 15.92
+    },
+    {
+      "name": "Python",
+      "bytes": 148404,
+      "percent": 4.47
     },
     {
       "name": "Go",
       "bytes": 133933,
-      "percent": 4.06
-    },
-    {
-      "name": "Python",
-      "bytes": 125539,
-      "percent": 3.81
+      "percent": 4.04
     },
     {
       "name": "CSS",
       "bytes": 32134,
-      "percent": 0.98
+      "percent": 0.97
     },
     {
       "name": "Shell",
@@ -66,15 +66,13 @@
       "percent": 0.02
     }
   ],
-  "language_total_bytes": 3295332,
+  "language_total_bytes": 3318197,
   "contribution": {
-    "total_1y": 107,
-    "commits_1y": 88,
-    "recent_streak": 6,
+    "total_1y": 110,
+    "commits_1y": 91,
     "longest_streak": 6,
-    "active_days": 22,
+    "active_days": 23,
     "max_day": 28,
-    "last_active": "2026-12-21",
     "days": [
       {
         "date": "2025-12-21",
@@ -1546,7 +1544,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 0
+        "count": 3
       }
     ]
   }

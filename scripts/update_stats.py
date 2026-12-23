@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the bilingual GitHub profile charts from one synced data snapshot."""
+"""Refresh the bilingual GitHub profile charts from one GitHub data snapshot."""
 
 from __future__ import annotations
 
@@ -84,10 +84,10 @@ def run_gh_json(*args: str):
 def fetch_snapshot(snapshot_date: str) -> dict:
     user = run_gh_json("api", "users/M24VC")
     repos = run_gh_json("api", "users/M24VC/repos?per_page=100&sort=updated")
-    originals = [repo for repo in repos if not repo.get("fork")]
+    non_forks = [repo for repo in repos if not repo.get("fork")]
 
     language_bytes: collections.Counter[str] = collections.Counter()
-    for repo in originals:
+    for repo in non_forks:
         langs = run_gh_json("api", f"repos/M24VC/{repo['name']}/languages")
         for name, size in langs.items():
             language_bytes[name] += int(size)
@@ -132,14 +132,6 @@ def fetch_snapshot(snapshot_date: str) -> dict:
             running = 0
             previous = current_date
 
-    last_active_index = max(i for i, day in enumerate(days) if day["count"] > 0)
-    recent_streak = 0
-    for i in range(last_active_index, -1, -1):
-        if days[i]["count"] > 0:
-            recent_streak += 1
-        else:
-            break
-
     total_bytes = sum(language_bytes.values()) or 1
     languages = [
         {
@@ -160,22 +152,20 @@ def fetch_snapshot(snapshot_date: str) -> dict:
         },
         "stats": {
             "public_repos": int(user["public_repos"]),
-            "original_repos": len(originals),
-            "stars": sum(int(repo.get("stargazers_count", 0)) for repo in originals),
+            "non_fork_repos": len(non_forks),
+            "stars": sum(int(repo.get("stargazers_count", 0)) for repo in non_forks),
             "commits_1y": int(collection["totalCommitContributions"]),
             "contributions_1y": int(calendar["totalContributions"]),
-            "contributed_repos_1y": int(collection["totalRepositoriesWithContributedCommits"]),
+            "repos_with_commits_1y": int(collection["totalRepositoriesWithContributedCommits"]),
         },
         "languages": languages,
         "language_total_bytes": total_bytes,
         "contribution": {
             "total_1y": int(calendar["totalContributions"]),
             "commits_1y": int(collection["totalCommitContributions"]),
-            "recent_streak": recent_streak,
             "longest_streak": longest,
             "active_days": sum(1 for day in days if day["count"] > 0),
             "max_day": max((day["count"] for day in days), default=0),
-            "last_active": days[last_active_index]["date"],
             "days": days,
         },
     }
@@ -223,7 +213,7 @@ def header(title: str, subtitle: str, snapshot_date: str, theme: dict, width: in
       <text x="32" y="58" fill="{theme['muted']}" font-size="12.5" font-weight="500">{esc(subtitle)}</text>
     </g>
     <rect x="{pill_x}" y="22" width="{pill_w}" height="26" rx="13" fill="{theme['panel']}" stroke="{theme['border']}" stroke-width="1"/>
-    <text x="{pill_x + pill_w / 2:.1f}" y="39" text-anchor="middle" fill="{theme['teal_bright']}" font-size="10.5" font-weight="700" letter-spacing="0.6" font-family="{FONT_MONO}">SYNCED · {esc(snapshot_date)}</text>'''
+    <text x="{pill_x + pill_w / 2:.1f}" y="39" text-anchor="middle" fill="{theme['teal_bright']}" font-size="10.5" font-weight="700" letter-spacing="0.6" font-family="{FONT_MONO}">SNAPSHOT · {esc(snapshot_date)}</text>'''
 
 
 def render_stats(snapshot: dict, mode: str) -> str:
@@ -232,11 +222,11 @@ def render_stats(snapshot: dict, mode: str) -> str:
     uid = f"stats-{mode}"
     metrics = [
         (stats["public_repos"], "公開專案", "Public repositories"),
-        (stats["original_repos"], "原創專案", "Original repositories"),
-        (stats["stars"], "獲得星數", "Stars earned"),
+        (stats["non_fork_repos"], "非 Fork 公開專案", "Public non-fork repositories"),
+        (stats["stars"], "星數", "Stars"),
         (stats["commits_1y"], "近一年提交", "Commits · 1Y"),
         (stats["contributions_1y"], "近一年貢獻", "Contributions · 1Y"),
-        (stats["contributed_repos_1y"], "參與專案", "Repos contributed · 1Y"),
+        (stats["repos_with_commits_1y"], "有提交的專案", "Repos with commits · 1Y"),
     ]
     cols = [32, 270, 508]
     rows = [(110, 132, 148), (188, 210, 226)]
@@ -249,16 +239,16 @@ def render_stats(snapshot: dict, mode: str) -> str:
             f'<text x="{col}" y="{zh_y}" fill="{theme["muted"]}" font-size="13.5" font-weight="600" font-family="{FONT_SANS}">{esc(zh)}</text>'
             f'<text x="{col}" y="{en_y}" fill="{theme["dim"]}" font-size="11" font-weight="500" font-family="{FONT_SANS}">{esc(en)}</text>'
         )
-    body = f'''{header('GitHub 數據 · GitHub Stats', '公開專案、貢獻與社群訊號 / Public repositories, contributions, and community signals', snapshot['generated_at'], theme, 760)}
+    body = f'''{header('GitHub 數據 · GitHub Stats', 'GitHub 公開資料 / Public GitHub data', snapshot['generated_at'], theme, 760)}
     <line x1="246" y1="78" x2="246" y2="230" stroke="{theme['border']}" stroke-width="1"/>
     <line x1="484" y1="78" x2="484" y2="230" stroke="{theme['border']}" stroke-width="1"/>
     <line x1="32" y1="158" x2="728" y2="158" stroke="{theme['border']}" stroke-width="1"/>
     {''.join(parts)}'''
     desc = (
         f"GitHub stats / GitHub 統計資料: {stats['public_repos']} public repositories, "
-        f"{stats['original_repos']} original repositories, {stats['stars']} stars, "
+        f"{stats['non_fork_repos']} public non-fork repositories, {stats['stars']} stars, "
         f"{stats['commits_1y']} commits and {stats['contributions_1y']} contributions in the last year, "
-        f"{stats['contributed_repos_1y']} contributed repositories."
+        f"{stats['repos_with_commits_1y']} repositories with commits."
     )
     return svg_shell(uid, "GitHub 數據 · GitHub Stats", desc, 760, 248, theme, body)
 
@@ -316,17 +306,17 @@ def render_languages(snapshot: dict, mode: str) -> str:
         )
 
     lang_count = len(snapshot["languages"])
-    original_count = snapshot["stats"]["original_repos"]
-    body = f'''{header('最常用的語言 · Top Languages', '依公開原創專案的程式碼位元組計算 / By code bytes across public original repositories', snapshot['generated_at'], theme, 760)}
+    non_fork_count = snapshot["stats"]["non_fork_repos"]
+    body = f'''{header('語言分布 · Language Breakdown', '依公開非 Fork 專案的程式碼位元組計算 / By code bytes across public non-fork repositories', snapshot['generated_at'], theme, 760)}
     {''.join(arcs)}
     <text x="{cx}" y="{cy + 4}" text-anchor="middle" fill="{theme['text']}" font-size="30" font-weight="800" font-family="{FONT_SANS}">{lang_count}</text>
     <text x="{cx}" y="{cy + 24}" text-anchor="middle" fill="{theme['dim']}" font-size="10.5" font-weight="600" letter-spacing="1.2" font-family="{FONT_SANS}">語言 · LANGS</text>
     {''.join(list_parts)}
     <line x1="32" y1="286" x2="728" y2="286" stroke="{theme['border']}" stroke-width="1"/>
-    <text x="32" y="306" fill="{theme['dim']}" font-size="11" font-weight="500" font-family="{FONT_SANS}">{original_count} 個公開原創專案</text>
-    <text x="728" y="306" text-anchor="end" fill="{theme['dim']}" font-size="11" font-weight="500" font-family="{FONT_SANS}">{original_count} public original repositories</text>'''
+    <text x="32" y="306" fill="{theme['dim']}" font-size="11" font-weight="500" font-family="{FONT_SANS}">{non_fork_count} 個公開非 Fork 專案</text>
+    <text x="728" y="306" text-anchor="end" fill="{theme['dim']}" font-size="11" font-weight="500" font-family="{FONT_SANS}">{non_fork_count} public non-fork repositories</text>'''
     top_desc = ", ".join(f"{row['label']} {row['percent']:.2f}%" for row in rows)
-    return svg_shell(uid, "最常用的語言 · Top Languages", f"Top languages by code bytes: {top_desc}", 760, 320, theme, body)
+    return svg_shell(uid, "語言分布 · Language Breakdown", f"Language breakdown by code bytes: {top_desc}", 760, 320, theme, body)
 
 
 def render_contributions(snapshot: dict, mode: str) -> str:
@@ -427,16 +417,12 @@ def render_contributions(snapshot: dict, mode: str) -> str:
     {legend_squares}
     <text x="632" y="246" fill="{theme['dim']}" font-size="11" font-weight="600" font-family="{FONT_SANS}">多 / More</text>
     <text x="632" y="270" fill="{theme['muted']}" font-size="11.5" font-weight="600" font-family="{FONT_SANS}">{contrib['active_days']} 活躍日</text>
-    <text x="632" y="285" fill="{theme['dim']}" font-size="10.5" font-weight="500" font-family="{FONT_SANS}">{contrib['active_days']} active days</text>
-    <line x1="32" y1="296" x2="728" y2="296" stroke="{theme['border']}" stroke-width="1"/>
-    <text x="32" y="320" fill="{theme['dim']}" font-size="11.5" font-weight="500" font-family="{FONT_SANS}">最近連續 {contrib['recent_streak']} 天 · {snapshot['stats']['contributed_repos_1y']} 個參與專案</text>
-    <text x="728" y="320" text-anchor="end" fill="{theme['dim']}" font-size="11.5" font-weight="500" font-family="{FONT_SANS}">{contrib['recent_streak']}-day recent streak · {snapshot['stats']['contributed_repos_1y']} repos contributed</text>'''
+    <text x="632" y="285" fill="{theme['dim']}" font-size="10.5" font-weight="500" font-family="{FONT_SANS}">{contrib['active_days']} active days</text>'''
     desc = (
         f"Contribution activity: {contrib['total_1y']} contributions and {contrib['commits_1y']} commits in the last year, "
-        f"{contrib['recent_streak']}-day recent streak, {contrib['longest_streak']}-day longest streak, "
-        f"with a 12-month contribution heatmap."
+        f"{contrib['longest_streak']}-day longest streak, with a 12-month contribution heatmap."
     )
-    return svg_shell(uid, "貢獻活動 · Contribution Activity", desc, 760, 344, theme, body)
+    return svg_shell(uid, "貢獻活動 · Contribution Activity", desc, 760, 310, theme, body)
 
 
 def update_readme_version(snapshot_date: str) -> None:
@@ -484,12 +470,11 @@ def main() -> int:
             {
                 "date": snapshot_date,
                 "public_repos": stats["public_repos"],
-                "original_repos": stats["original_repos"],
+                "non_fork_repos": stats["non_fork_repos"],
                 "stars": stats["stars"],
                 "commits_1y": stats["commits_1y"],
                 "contributions_1y": stats["contributions_1y"],
-                "contributed_repos_1y": stats["contributed_repos_1y"],
-                "recent_streak": contrib["recent_streak"],
+                "repos_with_commits_1y": stats["repos_with_commits_1y"],
                 "longest_streak": contrib["longest_streak"],
                 "top_languages": snapshot["languages"][:7],
             },
